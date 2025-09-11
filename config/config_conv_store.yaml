@@ -2,14 +2,14 @@
 # This file configures where and how conversation history is stored
 
 # Default storage endpoint to use
-default_storage: qdrant_local
+default_storage: qdrant_url
 
 # Storage endpoints configuration
 storage_endpoints:
   
   # Local Qdrant storage (default)
   qdrant_local:
-    enabled: true
+    enabled: false
     type: qdrant
     # Local file-based storage path
     database_path: "../data/conversations_db"
@@ -20,7 +20,7 @@ storage_endpoints:
     
   # Remote Qdrant server
   qdrant_remote:
-    enabled: false
+    enabled: true
     type: qdrant
     # Qdrant server URL (from environment variable)
     url_env: QDRANT_CONVERSATIONS_URL
