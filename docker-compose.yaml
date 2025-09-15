@@ -17,6 +17,7 @@ services:
       - NLWEB_CONFIG_DIR=/app/config
       - QDRANT_URL=http://qdrant:6333
     volumes:
+      - ./code/python:/app/python  # Mount code for development (read-write)
       - ./data:/app/data
       - ./config:/app/config:ro
       - ./static:/static:ro       # optional, for web UI
